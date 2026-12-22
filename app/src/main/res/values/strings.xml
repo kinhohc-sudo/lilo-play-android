@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Lilo Play</string>
+    <string name="accessibility_service_summary">Identifica avisos de continuidade em aplicativos de reprodução permitidos</string>
+    <string name="accessibility_service_description">O Lilo Play observa elementos de interface dos aplicativos de reprodução listados, reconhece avisos conhecidos e pode executar uma ação de continuar após validação. O processamento visual é transitório e local.</string>
+</resources>
